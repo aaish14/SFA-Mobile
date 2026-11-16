@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="Project" icon-name="standard:work_order">
+        <div class="slds-grid slds-wrap slds-p-horizontal_medium">
+            <template for:each={sections} for:item="section">
+                <section key={section.title} class="slds-col slds-size_1-of-1 slds-large-size_1-of-2 slds-p-around_small">
+                    <h2 class="slds-text-heading_small slds-m-bottom_x-small">{section.title}</h2>
+                    <ul class="slds-has-dividers_bottom-space">
+                        <template for:each={section.links} for:item="link">
+                            <li key={link.label} class="slds-item slds-p-vertical_x-small"><a href={link.url}>{link.label}</a></li>
+                        </template>
+                    </ul>
+                </section>
+            </template>
+        </div>
+    </lightning-card>
+</template>
